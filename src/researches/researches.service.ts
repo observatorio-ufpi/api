@@ -1556,6 +1556,8 @@ export class ResearchesService {
                 ItemReceitaTipos23.RECEITA_DE_TRANSFERENCIAS_DE_CONVENIOS,
                 ItemReceitaTipos23.RECEITA_DE_OPERACOES_DE_CREDITO_VINCULADAS_A_EDUCACAO,
                 ItemReceitaTipos23.RECEITA_DE_ROYALTIES_DESTINADOS_A_EDUCACAO,
+                // linha 31.5, só existe a partir de 2025 (coluna nova da Tabela 4)
+                ItemReceitaTipos23.RECEITA_DE_PRECATORIOS_FUNDEF_FUNDEB,
                 ItemReceitaTipos23.OUTRAS_RECEITAS_PARA_FINANCIAMENTO_DO_ENSINO,
                 ItemReceitaTipos23.TOTAL_DAS_RECEITAS_ADICIONAIS_PARA_FINANCIAMENTO_DO_ENSINO,
               ],
