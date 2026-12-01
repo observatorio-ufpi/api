@@ -1,0 +1,12 @@
+{
+  "modo": "dry-run",
+  "resumo": {
+    "pares": 365,
+    "municipios": 22,
+    "camposLevadosDeAParaB": 89,
+    "linhasCopiadasDeAParaB": 1,
+    "relatoriosApagados": 365,
+    "diferencasOriginaisMantidasComoEmB": 127
+  },
+  "erros": []
+}

@@ -1,0 +1,2945 @@
+{
+  "modo": "apply",
+  "resumo": {
+    "documentos": 224,
+    "relatoriosACriar": 111,
+    "relatoriosACompletar": 113,
+    "linhasACriar": 14765,
+    "porTabela": {
+      "receita23 (precatórios 31.5)": 224,
+      "receita23": 5217,
+      "recursosRecebidosNaoUtilizados23": 444,
+      "despesa23": 5106,
+      "despesasCusteadasFundebExercicio23": 888,
+      "indicadores23Art212": 333,
+      "indicador23Art25Maximo10PorCentoDeSuperavit": 111,
+      "indicador23Art25AplicacaoSuperavit": 333,
+      "apuracaoDespesasLimiteMinimoConstitucional23": 777,
+      "apuracaoLimiteMinimoConstitucional23": 111,
+      "restosAPagarParaCumprimentoDoLimite23": 444,
+      "controleDisponibilidadeFinanceiraEConciliacaoBancaria23": 777
+    },
+    "municipiosComPrecatorios": 88
+  },
+  "avisos": [],
+  "precatorios": [
+    {
+      "codigoMunicipio": "220005",
+      "nomeMunicipio": "Acauã",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220010",
+      "nomeMunicipio": "Agricolândia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220020",
+      "nomeMunicipio": "Água Branca",
+      "previsaoAtualizada": 5000000,
+      "realizado": 4539797.62
+    },
+    {
+      "codigoMunicipio": "220025",
+      "nomeMunicipio": "Alagoinha do Piauí",
+      "previsaoAtualizada": 1001000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220027",
+      "nomeMunicipio": "Alegrete do Piauí",
+      "previsaoAtualizada": 12600000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220030",
+      "nomeMunicipio": "Alto Longá",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220040",
+      "nomeMunicipio": "Altos",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220045",
+      "nomeMunicipio": "Alvorada do Gurguéia",
+      "previsaoAtualizada": 1000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220050",
+      "nomeMunicipio": "Amarante",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220060",
+      "nomeMunicipio": "Angical do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220070",
+      "nomeMunicipio": "Anísio de Abreu",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220080",
+      "nomeMunicipio": "Antônio Almeida",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220090",
+      "nomeMunicipio": "Aroazes",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220095",
+      "nomeMunicipio": "Aroeiras do Itaim",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220100",
+      "nomeMunicipio": "Arraial",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220105",
+      "nomeMunicipio": "Assunção do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220110",
+      "nomeMunicipio": "Avelino Lopes",
+      "previsaoAtualizada": 200000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220115",
+      "nomeMunicipio": "Baixa Grande do Ribeiro",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220117",
+      "nomeMunicipio": "Barra D'Alcântara",
+      "previsaoAtualizada": 10514965.96,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220120",
+      "nomeMunicipio": "Barras",
+      "previsaoAtualizada": 3492720,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220130",
+      "nomeMunicipio": "Barreiras do Piauí",
+      "previsaoAtualizada": 18900,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220140",
+      "nomeMunicipio": "Barro Duro",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220150",
+      "nomeMunicipio": "Batalha",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220155",
+      "nomeMunicipio": "Bela Vista do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220157",
+      "nomeMunicipio": "Belém do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220160",
+      "nomeMunicipio": "Beneditinos",
+      "previsaoAtualizada": 7386125,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220170",
+      "nomeMunicipio": "Bertolínia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220173",
+      "nomeMunicipio": "Betânia do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220177",
+      "nomeMunicipio": "Boa Hora",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220180",
+      "nomeMunicipio": "Bocaina",
+      "previsaoAtualizada": 2550000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220190",
+      "nomeMunicipio": "Bom Jesus",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220191",
+      "nomeMunicipio": "Bom Princípio do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220192",
+      "nomeMunicipio": "Bonfim do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220194",
+      "nomeMunicipio": "Boqueirão do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220196",
+      "nomeMunicipio": "Brasileira",
+      "previsaoAtualizada": 1290000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220198",
+      "nomeMunicipio": "Brejo do Piauí",
+      "previsaoAtualizada": 2276200,
+      "realizado": 2034603.67
+    },
+    {
+      "codigoMunicipio": "220200",
+      "nomeMunicipio": "Buriti dos Lopes",
+      "previsaoAtualizada": 1980000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220202",
+      "nomeMunicipio": "Buriti dos Montes",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220205",
+      "nomeMunicipio": "Cabeceiras do Piauí",
+      "previsaoAtualizada": 13826600,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220207",
+      "nomeMunicipio": "Cajazeiras do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220208",
+      "nomeMunicipio": "Cajueiro da Praia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220209",
+      "nomeMunicipio": "Caldeirão Grande do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220210",
+      "nomeMunicipio": "Campinas do Piauí",
+      "previsaoAtualizada": 1500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220211",
+      "nomeMunicipio": "Campo Alegre do Fidalgo",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220213",
+      "nomeMunicipio": "Campo Grande do Piauí",
+      "previsaoAtualizada": 2848971,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220217",
+      "nomeMunicipio": "Campo Largo do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220220",
+      "nomeMunicipio": "Campo Maior",
+      "previsaoAtualizada": 350000,
+      "realizado": 485433.9
+    },
+    {
+      "codigoMunicipio": "220225",
+      "nomeMunicipio": "Canavieira",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220230",
+      "nomeMunicipio": "Canto do Buriti",
+      "previsaoAtualizada": 0,
+      "realizado": 28.24
+    },
+    {
+      "codigoMunicipio": "220240",
+      "nomeMunicipio": "Capitão de Campos",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220245",
+      "nomeMunicipio": "Capitão Gervásio Oliveira",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220250",
+      "nomeMunicipio": "Caracol",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220253",
+      "nomeMunicipio": "Caraúbas do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220255",
+      "nomeMunicipio": "Caridade do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220260",
+      "nomeMunicipio": "Castelo do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220265",
+      "nomeMunicipio": "Caxingó",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220270",
+      "nomeMunicipio": "Cocal",
+      "previsaoAtualizada": 600000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220271",
+      "nomeMunicipio": "Cocal de Telha",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220272",
+      "nomeMunicipio": "Cocal dos Alves",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220273",
+      "nomeMunicipio": "Coivaras",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220275",
+      "nomeMunicipio": "Colônia do Gurguéia",
+      "previsaoAtualizada": 30000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220277",
+      "nomeMunicipio": "Colônia do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220280",
+      "nomeMunicipio": "Conceição do Canindé",
+      "previsaoAtualizada": 1997365.79,
+      "realizado": 1929454.54
+    },
+    {
+      "codigoMunicipio": "220285",
+      "nomeMunicipio": "Coronel José Dias",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220290",
+      "nomeMunicipio": "Corrente",
+      "previsaoAtualizada": 399650.12,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220300",
+      "nomeMunicipio": "Cristalândia do Piauí",
+      "previsaoAtualizada": 2995000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220310",
+      "nomeMunicipio": "Cristino Castro",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220320",
+      "nomeMunicipio": "Curimatá",
+      "previsaoAtualizada": 1000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220323",
+      "nomeMunicipio": "Currais",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220325",
+      "nomeMunicipio": "Curralinhos",
+      "previsaoAtualizada": 0,
+      "realizado": 3531391.41
+    },
+    {
+      "codigoMunicipio": "220327",
+      "nomeMunicipio": "Curral Novo do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220330",
+      "nomeMunicipio": "Demerval Lobão",
+      "previsaoAtualizada": 0,
+      "realizado": 30487.48
+    },
+    {
+      "codigoMunicipio": "220335",
+      "nomeMunicipio": "Dirceu Arcoverde",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220340",
+      "nomeMunicipio": "Dom Expedito Lopes",
+      "previsaoAtualizada": 6292000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220342",
+      "nomeMunicipio": "Domingos Mourão",
+      "previsaoAtualizada": 12763732,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220345",
+      "nomeMunicipio": "Dom Inocêncio",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220350",
+      "nomeMunicipio": "Elesbão Veloso",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220360",
+      "nomeMunicipio": "Eliseu Martins",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220370",
+      "nomeMunicipio": "Esperantina",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220375",
+      "nomeMunicipio": "Fartura do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220380",
+      "nomeMunicipio": "Flores do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220385",
+      "nomeMunicipio": "Floresta do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220390",
+      "nomeMunicipio": "Floriano",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220400",
+      "nomeMunicipio": "Francinópolis",
+      "previsaoAtualizada": 8794368.61,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220410",
+      "nomeMunicipio": "Francisco Ayres",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220415",
+      "nomeMunicipio": "Francisco Macedo",
+      "previsaoAtualizada": 77000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220420",
+      "nomeMunicipio": "Francisco Santos",
+      "previsaoAtualizada": 300000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220430",
+      "nomeMunicipio": "Fronteiras",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220435",
+      "nomeMunicipio": "Geminiano",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220440",
+      "nomeMunicipio": "Gilbués",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220450",
+      "nomeMunicipio": "Guadalupe",
+      "previsaoAtualizada": 3000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220455",
+      "nomeMunicipio": "Guaribas",
+      "previsaoAtualizada": 1000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220460",
+      "nomeMunicipio": "Hugo Napoleão",
+      "previsaoAtualizada": 18000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220465",
+      "nomeMunicipio": "Ilha Grande",
+      "previsaoAtualizada": 1990000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220470",
+      "nomeMunicipio": "Inhuma",
+      "previsaoAtualizada": 12790959,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220480",
+      "nomeMunicipio": "Ipiranga do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220490",
+      "nomeMunicipio": "Isaías Coelho",
+      "previsaoAtualizada": 2400000,
+      "realizado": 2616976.55
+    },
+    {
+      "codigoMunicipio": "220500",
+      "nomeMunicipio": "Itainópolis",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220510",
+      "nomeMunicipio": "Itaueira",
+      "previsaoAtualizada": 312123.28,
+      "realizado": 310733.34
+    },
+    {
+      "codigoMunicipio": "220515",
+      "nomeMunicipio": "Jacobina do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220520",
+      "nomeMunicipio": "Jaicós",
+      "previsaoAtualizada": 300000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220525",
+      "nomeMunicipio": "Jardim do Mulato",
+      "previsaoAtualizada": 4950,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220527",
+      "nomeMunicipio": "Jatobá do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220530",
+      "nomeMunicipio": "Jerumenha",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220535",
+      "nomeMunicipio": "João Costa",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220540",
+      "nomeMunicipio": "Joaquim Pires",
+      "previsaoAtualizada": 1800000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220545",
+      "nomeMunicipio": "Joca Marques",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220550",
+      "nomeMunicipio": "José de Freitas",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220551",
+      "nomeMunicipio": "Juazeiro do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220552",
+      "nomeMunicipio": "Júlio Borges",
+      "previsaoAtualizada": 500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220553",
+      "nomeMunicipio": "Jurema",
+      "previsaoAtualizada": 100000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220554",
+      "nomeMunicipio": "Lagoinha do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220555",
+      "nomeMunicipio": "Lagoa Alegre",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220556",
+      "nomeMunicipio": "Lagoa do Barro do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220557",
+      "nomeMunicipio": "Lagoa de São Francisco",
+      "previsaoAtualizada": 10500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220558",
+      "nomeMunicipio": "Lagoa do Piauí",
+      "previsaoAtualizada": 12421.7,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220559",
+      "nomeMunicipio": "Lagoa do Sítio",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220560",
+      "nomeMunicipio": "Landri Sales",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220570",
+      "nomeMunicipio": "Luís Correia",
+      "previsaoAtualizada": 1995000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220580",
+      "nomeMunicipio": "Luzilândia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220585",
+      "nomeMunicipio": "Madeiro",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220590",
+      "nomeMunicipio": "Manoel Emídio",
+      "previsaoAtualizada": 1472100,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220595",
+      "nomeMunicipio": "Marcolândia",
+      "previsaoAtualizada": 550000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220600",
+      "nomeMunicipio": "Marcos Parente",
+      "previsaoAtualizada": 500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220605",
+      "nomeMunicipio": "Massapê do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220610",
+      "nomeMunicipio": "Matias Olímpio",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220620",
+      "nomeMunicipio": "Miguel Alves",
+      "previsaoAtualizada": 999999,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220630",
+      "nomeMunicipio": "Miguel Leão",
+      "previsaoAtualizada": 2706541.28,
+      "realizado": 2706541.28
+    },
+    {
+      "codigoMunicipio": "220635",
+      "nomeMunicipio": "Milton Brandão",
+      "previsaoAtualizada": 16140405,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220640",
+      "nomeMunicipio": "Monsenhor Gil",
+      "previsaoAtualizada": 0,
+      "realizado": 26337.66
+    },
+    {
+      "codigoMunicipio": "220650",
+      "nomeMunicipio": "Monsenhor Hipólito",
+      "previsaoAtualizada": 50000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220660",
+      "nomeMunicipio": "Monte Alegre do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220665",
+      "nomeMunicipio": "Morro Cabeça no Tempo",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220667",
+      "nomeMunicipio": "Morro do Chapéu do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220669",
+      "nomeMunicipio": "Murici dos Portelas",
+      "previsaoAtualizada": 2500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220670",
+      "nomeMunicipio": "Nazaré do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220672",
+      "nomeMunicipio": "Nazária",
+      "previsaoAtualizada": 6000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220675",
+      "nomeMunicipio": "Nossa Senhora de Nazaré",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220680",
+      "nomeMunicipio": "Nossa Senhora dos Remédios",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220690",
+      "nomeMunicipio": "Novo Oriente do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220695",
+      "nomeMunicipio": "Novo Santo Antônio",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220700",
+      "nomeMunicipio": "Oeiras",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220710",
+      "nomeMunicipio": "Olho D'Água do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220720",
+      "nomeMunicipio": "Padre Marcos",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220730",
+      "nomeMunicipio": "Paes Landim",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220735",
+      "nomeMunicipio": "Pajeú do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220740",
+      "nomeMunicipio": "Palmeira do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220750",
+      "nomeMunicipio": "Palmeirais",
+      "previsaoAtualizada": 188000,
+      "realizado": 275657.22
+    },
+    {
+      "codigoMunicipio": "220755",
+      "nomeMunicipio": "Paquetá",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220760",
+      "nomeMunicipio": "Parnaguá",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220770",
+      "nomeMunicipio": "Parnaíba",
+      "previsaoAtualizada": 0,
+      "realizado": 38237787.69
+    },
+    {
+      "codigoMunicipio": "220775",
+      "nomeMunicipio": "Passagem Franca do Piauí",
+      "previsaoAtualizada": 87285,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220777",
+      "nomeMunicipio": "Patos do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220779",
+      "nomeMunicipio": "Pau D'Arco do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220780",
+      "nomeMunicipio": "Paulistana",
+      "previsaoAtualizada": 11000000,
+      "realizado": 9947387.9
+    },
+    {
+      "codigoMunicipio": "220785",
+      "nomeMunicipio": "Pavussu",
+      "previsaoAtualizada": 1229520,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220790",
+      "nomeMunicipio": "Pedro II",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220793",
+      "nomeMunicipio": "Pedro Laurentino",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220795",
+      "nomeMunicipio": "Nova Santa Rita",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220800",
+      "nomeMunicipio": "Picos",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220810",
+      "nomeMunicipio": "Pimenteiras",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220820",
+      "nomeMunicipio": "Pio IX",
+      "previsaoAtualizada": 6198451.39,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220830",
+      "nomeMunicipio": "Piracuruca",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220840",
+      "nomeMunicipio": "Piripiri",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220850",
+      "nomeMunicipio": "Porto",
+      "previsaoAtualizada": 3111000,
+      "realizado": 3974776.58
+    },
+    {
+      "codigoMunicipio": "220855",
+      "nomeMunicipio": "Porto Alegre do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220860",
+      "nomeMunicipio": "Prata do Piauí",
+      "previsaoAtualizada": 500000,
+      "realizado": 24954.75
+    },
+    {
+      "codigoMunicipio": "220865",
+      "nomeMunicipio": "Queimada Nova",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220870",
+      "nomeMunicipio": "Redenção do Gurguéia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220880",
+      "nomeMunicipio": "Regeneração",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220885",
+      "nomeMunicipio": "Riacho Frio",
+      "previsaoAtualizada": 5746363,
+      "realizado": 8056341.5
+    },
+    {
+      "codigoMunicipio": "220887",
+      "nomeMunicipio": "Ribeira do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220890",
+      "nomeMunicipio": "Ribeiro Gonçalves",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220900",
+      "nomeMunicipio": "Rio Grande do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220910",
+      "nomeMunicipio": "Santa Cruz do Piauí",
+      "previsaoAtualizada": 6000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220915",
+      "nomeMunicipio": "Santa Cruz dos Milagres",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220920",
+      "nomeMunicipio": "Santa Filomena",
+      "previsaoAtualizada": 1026000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220930",
+      "nomeMunicipio": "Santa Luz",
+      "previsaoAtualizada": 8573040,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220935",
+      "nomeMunicipio": "Santana do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220937",
+      "nomeMunicipio": "Santa Rosa do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220940",
+      "nomeMunicipio": "Santo Antônio de Lisboa",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220945",
+      "nomeMunicipio": "Santo Antônio dos Milagres",
+      "previsaoAtualizada": 7500,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220950",
+      "nomeMunicipio": "Santo Inácio do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 355155.2
+    },
+    {
+      "codigoMunicipio": "220955",
+      "nomeMunicipio": "São Braz do Piauí",
+      "previsaoAtualizada": 460000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220960",
+      "nomeMunicipio": "São Félix do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220965",
+      "nomeMunicipio": "São Francisco de Assis do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220970",
+      "nomeMunicipio": "São Francisco do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220975",
+      "nomeMunicipio": "São Gonçalo do Gurguéia",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220980",
+      "nomeMunicipio": "São Gonçalo do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220985",
+      "nomeMunicipio": "São João da Canabrava",
+      "previsaoAtualizada": 1647,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220987",
+      "nomeMunicipio": "São João da Fronteira",
+      "previsaoAtualizada": 0,
+      "realizado": 410409.66
+    },
+    {
+      "codigoMunicipio": "220990",
+      "nomeMunicipio": "São João da Serra",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220995",
+      "nomeMunicipio": "São João da Varjota",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "220997",
+      "nomeMunicipio": "São João do Arraial",
+      "previsaoAtualizada": 3000000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221000",
+      "nomeMunicipio": "São João do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221005",
+      "nomeMunicipio": "São José do Divino",
+      "previsaoAtualizada": 1980000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221010",
+      "nomeMunicipio": "São José do Peixe",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221020",
+      "nomeMunicipio": "São José do Piauí",
+      "previsaoAtualizada": 9431871.24,
+      "realizado": 791188.64
+    },
+    {
+      "codigoMunicipio": "221030",
+      "nomeMunicipio": "São Julião",
+      "previsaoAtualizada": 660000,
+      "realizado": 818070.08
+    },
+    {
+      "codigoMunicipio": "221035",
+      "nomeMunicipio": "São Lourenço do Piauí",
+      "previsaoAtualizada": 750000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221037",
+      "nomeMunicipio": "São Luis do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221038",
+      "nomeMunicipio": "São Miguel da Baixa Grande",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221039",
+      "nomeMunicipio": "São Miguel do Fidalgo",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221040",
+      "nomeMunicipio": "São Miguel do Tapuio",
+      "previsaoAtualizada": 500000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221050",
+      "nomeMunicipio": "São Pedro do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221060",
+      "nomeMunicipio": "São Raimundo Nonato",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221062",
+      "nomeMunicipio": "Sebastião Barros",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221063",
+      "nomeMunicipio": "Sebastião Leal",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221065",
+      "nomeMunicipio": "Sigefredo Pacheco",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221070",
+      "nomeMunicipio": "Simões",
+      "previsaoAtualizada": 14543156.25,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221080",
+      "nomeMunicipio": "Simplício Mendes",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221090",
+      "nomeMunicipio": "Socorro do Piauí",
+      "previsaoAtualizada": 558800,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221093",
+      "nomeMunicipio": "Sussuapara",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221095",
+      "nomeMunicipio": "Tamboril do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221097",
+      "nomeMunicipio": "Tanque do Piauí",
+      "previsaoAtualizada": 6158240,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221100",
+      "nomeMunicipio": "Teresina",
+      "previsaoAtualizada": 0,
+      "realizado": 149791.4
+    },
+    {
+      "codigoMunicipio": "221110",
+      "nomeMunicipio": "União",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221120",
+      "nomeMunicipio": "Uruçuí",
+      "previsaoAtualizada": 1880000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221130",
+      "nomeMunicipio": "Valença do Piauí",
+      "previsaoAtualizada": 1765037.5,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221135",
+      "nomeMunicipio": "Várzea Branca",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221140",
+      "nomeMunicipio": "Várzea Grande",
+      "previsaoAtualizada": 763921.5,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221150",
+      "nomeMunicipio": "Vera Mendes",
+      "previsaoAtualizada": 7300000,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221160",
+      "nomeMunicipio": "Vila Nova do Piauí",
+      "previsaoAtualizada": 0,
+      "realizado": 0
+    },
+    {
+      "codigoMunicipio": "221170",
+      "nomeMunicipio": "Wall Ferraz",
+      "previsaoAtualizada": 200000,
+      "realizado": 0
+    }
+  ],
+  "criados": [
+    {
+      "codigoMunicipio": "220005",
+      "nomeMunicipio": "Acauã",
+      "relatorioId": 668,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220010",
+      "nomeMunicipio": "Agricol├óndia",
+      "relatorioId": 669,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220020",
+      "nomeMunicipio": "├ügua Branca",
+      "relatorioId": 670,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220025",
+      "nomeMunicipio": "Alagoinha do Piau├¡",
+      "relatorioId": 671,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220027",
+      "nomeMunicipio": "Alegrete do Piau├¡",
+      "relatorioId": 672,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220030",
+      "nomeMunicipio": "Alto Long├í",
+      "relatorioId": 673,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220040",
+      "nomeMunicipio": "Altos",
+      "relatorioId": 674,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220045",
+      "nomeMunicipio": "Alvorada do Gurgu├®ia",
+      "relatorioId": 675,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220050",
+      "nomeMunicipio": "Amarante",
+      "relatorioId": 676,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220060",
+      "nomeMunicipio": "Angical do Piau├¡",
+      "relatorioId": 677,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220070",
+      "nomeMunicipio": "An├¡sio de Abreu",
+      "relatorioId": 678,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220080",
+      "nomeMunicipio": "Antônio Almeida",
+      "relatorioId": 679,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220090",
+      "nomeMunicipio": "Aroazes",
+      "relatorioId": 680,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220095",
+      "nomeMunicipio": "Aroeiras do Itaim",
+      "relatorioId": 681,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220100",
+      "nomeMunicipio": "Arraial",
+      "relatorioId": 682,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220105",
+      "nomeMunicipio": "Assun├º├úo do Piau├¡",
+      "relatorioId": 683,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220110",
+      "nomeMunicipio": "Avelino Lopes",
+      "relatorioId": 684,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220115",
+      "nomeMunicipio": "Baixa Grande do Ribeiro",
+      "relatorioId": 685,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220117",
+      "nomeMunicipio": "Barra D'Alc├óntara",
+      "relatorioId": 686,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220120",
+      "nomeMunicipio": "Barras",
+      "relatorioId": 687,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220130",
+      "nomeMunicipio": "Barreiras do Piau├¡",
+      "relatorioId": 688,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220140",
+      "nomeMunicipio": "Barro Duro",
+      "relatorioId": 689,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220150",
+      "nomeMunicipio": "Batalha",
+      "relatorioId": 690,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220155",
+      "nomeMunicipio": "Bela Vista do Piau├¡",
+      "relatorioId": 691,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220157",
+      "nomeMunicipio": "Bel├®m do Piau├¡",
+      "relatorioId": 692,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220160",
+      "nomeMunicipio": "Beneditinos",
+      "relatorioId": 693,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220170",
+      "nomeMunicipio": "Bertol├¡nia",
+      "relatorioId": 694,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220173",
+      "nomeMunicipio": "Bet├ónia do Piau├¡",
+      "relatorioId": 695,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220177",
+      "nomeMunicipio": "Boa Hora",
+      "relatorioId": 696,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220180",
+      "nomeMunicipio": "Bocaina",
+      "relatorioId": 697,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220190",
+      "nomeMunicipio": "Bom Jesus",
+      "relatorioId": 698,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220191",
+      "nomeMunicipio": "Bom Princípio do Piauí",
+      "relatorioId": 699,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220192",
+      "nomeMunicipio": "Bonfim do Piau├¡",
+      "relatorioId": 700,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220194",
+      "nomeMunicipio": "Boqueir├úo do Piau├¡",
+      "relatorioId": 701,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220196",
+      "nomeMunicipio": "Brasileira",
+      "relatorioId": 702,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220198",
+      "nomeMunicipio": "Brejo do Piau├¡",
+      "relatorioId": 703,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220200",
+      "nomeMunicipio": "Buriti dos Lopes",
+      "relatorioId": 704,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220202",
+      "nomeMunicipio": "Buriti dos Montes",
+      "relatorioId": 705,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220205",
+      "nomeMunicipio": "Cabeceiras do Piau├¡",
+      "relatorioId": 706,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220207",
+      "nomeMunicipio": "Cajazeiras do Piau├¡",
+      "relatorioId": 707,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220208",
+      "nomeMunicipio": "Cajueiro da Praia",
+      "relatorioId": 708,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220209",
+      "nomeMunicipio": "Caldeir├úo Grande do Piau├¡",
+      "relatorioId": 709,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220210",
+      "nomeMunicipio": "Campinas do Piau├¡",
+      "relatorioId": 710,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220211",
+      "nomeMunicipio": "Campo Alegre do Fidalgo",
+      "relatorioId": 711,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220213",
+      "nomeMunicipio": "Campo Grande do Piau├¡",
+      "relatorioId": 712,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220217",
+      "nomeMunicipio": "Campo Largo do Piau├¡",
+      "relatorioId": 713,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220220",
+      "nomeMunicipio": "Campo Maior",
+      "relatorioId": 714,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220225",
+      "nomeMunicipio": "Canavieira",
+      "relatorioId": 715,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220230",
+      "nomeMunicipio": "Canto do Buriti",
+      "relatorioId": 716,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220240",
+      "nomeMunicipio": "Capit├úo de Campos",
+      "relatorioId": 717,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220245",
+      "nomeMunicipio": "Capit├úo Gerv├ísio Oliveira",
+      "relatorioId": 718,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220250",
+      "nomeMunicipio": "Caracol",
+      "relatorioId": 719,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220253",
+      "nomeMunicipio": "Caraúbas do Piauí",
+      "relatorioId": 720,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220255",
+      "nomeMunicipio": "Caridade do Piau├¡",
+      "relatorioId": 721,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220260",
+      "nomeMunicipio": "Castelo do Piau├¡",
+      "relatorioId": 722,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220265",
+      "nomeMunicipio": "Caxingó",
+      "relatorioId": 723,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220270",
+      "nomeMunicipio": "Cocal",
+      "relatorioId": 724,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220271",
+      "nomeMunicipio": "Cocal de Telha",
+      "relatorioId": 725,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220272",
+      "nomeMunicipio": "Cocal dos Alves",
+      "relatorioId": 726,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220273",
+      "nomeMunicipio": "Coivaras",
+      "relatorioId": 727,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220275",
+      "nomeMunicipio": "Col├┤nia do Gurgu├®ia",
+      "relatorioId": 728,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220277",
+      "nomeMunicipio": "Col├┤nia do Piau├¡",
+      "relatorioId": 729,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220280",
+      "nomeMunicipio": "Concei├º├úo do Canind├®",
+      "relatorioId": 730,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220285",
+      "nomeMunicipio": "Coronel Jos├® Dias",
+      "relatorioId": 731,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220290",
+      "nomeMunicipio": "Corrente",
+      "relatorioId": 732,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220300",
+      "nomeMunicipio": "Cristal├óndia do Piau├¡",
+      "relatorioId": 733,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220310",
+      "nomeMunicipio": "Cristino Castro",
+      "relatorioId": 734,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220320",
+      "nomeMunicipio": "Curimat├í",
+      "relatorioId": 735,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220323",
+      "nomeMunicipio": "Currais",
+      "relatorioId": 736,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220325",
+      "nomeMunicipio": "Curralinhos",
+      "relatorioId": 737,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220327",
+      "nomeMunicipio": "Curral Novo do Piau├¡",
+      "relatorioId": 738,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220330",
+      "nomeMunicipio": "Demerval Lob├úo",
+      "relatorioId": 739,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220335",
+      "nomeMunicipio": "Dirceu Arcoverde",
+      "relatorioId": 740,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220340",
+      "nomeMunicipio": "Dom Expedito Lopes",
+      "relatorioId": 741,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220342",
+      "nomeMunicipio": "Domingos Mour├úo",
+      "relatorioId": 742,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220345",
+      "nomeMunicipio": "Dom Inoc├¬ncio",
+      "relatorioId": 743,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220350",
+      "nomeMunicipio": "Elesb├úo Veloso",
+      "relatorioId": 744,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220360",
+      "nomeMunicipio": "Eliseu Martins",
+      "relatorioId": 745,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220370",
+      "nomeMunicipio": "Esperantina",
+      "relatorioId": 746,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220375",
+      "nomeMunicipio": "Fartura do Piau├¡",
+      "relatorioId": 747,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220380",
+      "nomeMunicipio": "Flores do Piau├¡",
+      "relatorioId": 748,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220385",
+      "nomeMunicipio": "Floresta do Piau├¡",
+      "relatorioId": 749,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220390",
+      "nomeMunicipio": "Floriano",
+      "relatorioId": 750,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220400",
+      "nomeMunicipio": "Francin├│polis",
+      "relatorioId": 751,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220410",
+      "nomeMunicipio": "Francisco Ayres",
+      "relatorioId": 752,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220415",
+      "nomeMunicipio": "Francisco Macedo",
+      "relatorioId": 753,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220420",
+      "nomeMunicipio": "Francisco Santos",
+      "relatorioId": 754,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220430",
+      "nomeMunicipio": "Fronteiras",
+      "relatorioId": 755,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220435",
+      "nomeMunicipio": "Geminiano",
+      "relatorioId": 756,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220440",
+      "nomeMunicipio": "Gilbu├®s",
+      "relatorioId": 757,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220450",
+      "nomeMunicipio": "Guadalupe",
+      "relatorioId": 758,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220455",
+      "nomeMunicipio": "Guaribas",
+      "relatorioId": 759,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220460",
+      "nomeMunicipio": "Hugo Napole├úo",
+      "relatorioId": 760,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220465",
+      "nomeMunicipio": "Ilha Grande",
+      "relatorioId": 761,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220470",
+      "nomeMunicipio": "Inhuma",
+      "relatorioId": 762,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220480",
+      "nomeMunicipio": "Ipiranga do Piau├¡",
+      "relatorioId": 763,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220490",
+      "nomeMunicipio": "Isa├¡as Coelho",
+      "relatorioId": 764,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220500",
+      "nomeMunicipio": "Itain├│polis",
+      "relatorioId": 765,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220510",
+      "nomeMunicipio": "Itaueira",
+      "relatorioId": 766,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220515",
+      "nomeMunicipio": "Jacobina do Piau├¡",
+      "relatorioId": 767,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220520",
+      "nomeMunicipio": "Jaic├│s",
+      "relatorioId": 768,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220525",
+      "nomeMunicipio": "Jardim do Mulato",
+      "relatorioId": 769,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220527",
+      "nomeMunicipio": "Jatob├í do Piau├¡",
+      "relatorioId": 770,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220530",
+      "nomeMunicipio": "Jerumenha",
+      "relatorioId": 771,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220535",
+      "nomeMunicipio": "João Costa",
+      "relatorioId": 772,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220540",
+      "nomeMunicipio": "Joaquim Pires",
+      "relatorioId": 773,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220545",
+      "nomeMunicipio": "Joca Marques",
+      "relatorioId": 774,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220550",
+      "nomeMunicipio": "Jos├® de Freitas",
+      "relatorioId": 775,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220551",
+      "nomeMunicipio": "Juazeiro do Piau├¡",
+      "relatorioId": 776,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220552",
+      "nomeMunicipio": "J├║lio Borges",
+      "relatorioId": 777,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220553",
+      "nomeMunicipio": "Jurema",
+      "relatorioId": 778,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220554",
+      "nomeMunicipio": "Lagoinha do Piau├¡",
+      "relatorioId": 781,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220555",
+      "nomeMunicipio": "Lagoa Alegre",
+      "relatorioId": 782,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220556",
+      "nomeMunicipio": "Lagoa do Barro do Piau├¡",
+      "relatorioId": 783,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220557",
+      "nomeMunicipio": "Lagoa de S├úo Francisco",
+      "relatorioId": 784,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220558",
+      "nomeMunicipio": "Lagoa do Piau├¡",
+      "relatorioId": 785,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220559",
+      "nomeMunicipio": "Lagoa do S├¡tio",
+      "relatorioId": 786,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220560",
+      "nomeMunicipio": "Landri Sales",
+      "relatorioId": 787,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220570",
+      "nomeMunicipio": "Lu├¡s Correia",
+      "relatorioId": 788,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220580",
+      "nomeMunicipio": "Luzil├óndia",
+      "relatorioId": 789,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220585",
+      "nomeMunicipio": "Madeiro",
+      "relatorioId": 790,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220590",
+      "nomeMunicipio": "Manoel Em├¡dio",
+      "relatorioId": 791,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220595",
+      "nomeMunicipio": "Marcol├óndia",
+      "relatorioId": 792,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220600",
+      "nomeMunicipio": "Marcos Parente",
+      "relatorioId": 793,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220605",
+      "nomeMunicipio": "Massap├¬ do Piau├¡",
+      "relatorioId": 794,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220610",
+      "nomeMunicipio": "Matias Olímpio",
+      "relatorioId": 795,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220620",
+      "nomeMunicipio": "Miguel Alves",
+      "relatorioId": 796,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220630",
+      "nomeMunicipio": "Miguel Le├úo",
+      "relatorioId": 797,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220635",
+      "nomeMunicipio": "Milton Brand├úo",
+      "relatorioId": 798,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220640",
+      "nomeMunicipio": "Monsenhor Gil",
+      "relatorioId": 799,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220650",
+      "nomeMunicipio": "Monsenhor Hip├│lito",
+      "relatorioId": 800,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220660",
+      "nomeMunicipio": "Monte Alegre do Piau├¡",
+      "relatorioId": 801,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220665",
+      "nomeMunicipio": "Morro Cabe├ºa no Tempo",
+      "relatorioId": 802,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220667",
+      "nomeMunicipio": "Morro do Chap├®u do Piau├¡",
+      "relatorioId": 803,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220669",
+      "nomeMunicipio": "Murici dos Portelas",
+      "relatorioId": 804,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220670",
+      "nomeMunicipio": "Nazar├® do Piau├¡",
+      "relatorioId": 805,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220672",
+      "nomeMunicipio": "Naz├íria",
+      "relatorioId": 806,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220675",
+      "nomeMunicipio": "Nossa Senhora de Nazar├®",
+      "relatorioId": 779,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "220680",
+      "nomeMunicipio": "Nossa Senhora dos Rem├®dios",
+      "relatorioId": 807,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220690",
+      "nomeMunicipio": "Novo Oriente do Piau├¡",
+      "relatorioId": 808,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220695",
+      "nomeMunicipio": "Novo Santo Ant├┤nio",
+      "relatorioId": 809,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220700",
+      "nomeMunicipio": "Oeiras",
+      "relatorioId": 810,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220710",
+      "nomeMunicipio": "Olho D'Água do Piauí",
+      "relatorioId": 811,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220720",
+      "nomeMunicipio": "Padre Marcos",
+      "relatorioId": 812,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220730",
+      "nomeMunicipio": "Paes Landim",
+      "relatorioId": 813,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220735",
+      "nomeMunicipio": "Paje├║ do Piau├¡",
+      "relatorioId": 814,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220740",
+      "nomeMunicipio": "Palmeira do Piau├¡",
+      "relatorioId": 815,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220750",
+      "nomeMunicipio": "Palmeirais",
+      "relatorioId": 816,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220755",
+      "nomeMunicipio": "Paquet├í",
+      "relatorioId": 817,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220760",
+      "nomeMunicipio": "Parnaguá",
+      "relatorioId": 818,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220770",
+      "nomeMunicipio": "Parna├¡ba",
+      "relatorioId": 819,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220775",
+      "nomeMunicipio": "Passagem Franca do Piau├¡",
+      "relatorioId": 820,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220777",
+      "nomeMunicipio": "Patos do Piauí",
+      "relatorioId": 821,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220779",
+      "nomeMunicipio": "Pau D'Arco do Piauí",
+      "relatorioId": 822,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220780",
+      "nomeMunicipio": "Paulistana",
+      "relatorioId": 823,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220785",
+      "nomeMunicipio": "Pavussu",
+      "relatorioId": 824,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220790",
+      "nomeMunicipio": "Pedro II",
+      "relatorioId": 825,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220793",
+      "nomeMunicipio": "Pedro Laurentino",
+      "relatorioId": 826,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220795",
+      "nomeMunicipio": "Nova Santa Rita",
+      "relatorioId": 827,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220800",
+      "nomeMunicipio": "Picos",
+      "relatorioId": 828,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220810",
+      "nomeMunicipio": "Pimenteiras",
+      "relatorioId": 829,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220820",
+      "nomeMunicipio": "Pio IX",
+      "relatorioId": 830,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220830",
+      "nomeMunicipio": "Piracuruca",
+      "relatorioId": 831,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220840",
+      "nomeMunicipio": "Piripiri",
+      "relatorioId": 832,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220850",
+      "nomeMunicipio": "Porto",
+      "relatorioId": 833,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220855",
+      "nomeMunicipio": "Porto Alegre do Piau├¡",
+      "relatorioId": 834,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220860",
+      "nomeMunicipio": "Prata do Piau├¡",
+      "relatorioId": 835,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220865",
+      "nomeMunicipio": "Queimada Nova",
+      "relatorioId": 836,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220870",
+      "nomeMunicipio": "Reden├º├úo do Gurgu├®ia",
+      "relatorioId": 837,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220880",
+      "nomeMunicipio": "Regenera├º├úo",
+      "relatorioId": 838,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220885",
+      "nomeMunicipio": "Riacho Frio",
+      "relatorioId": 839,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220887",
+      "nomeMunicipio": "Ribeira do Piau├¡",
+      "relatorioId": 840,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220890",
+      "nomeMunicipio": "Ribeiro Gon├ºalves",
+      "relatorioId": 841,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220900",
+      "nomeMunicipio": "Rio Grande do Piau├¡",
+      "relatorioId": 842,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220910",
+      "nomeMunicipio": "Santa Cruz do Piau├¡",
+      "relatorioId": 843,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220915",
+      "nomeMunicipio": "Santa Cruz dos Milagres",
+      "relatorioId": 844,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220920",
+      "nomeMunicipio": "Santa Filomena",
+      "relatorioId": 845,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220930",
+      "nomeMunicipio": "Santa Luz",
+      "relatorioId": 846,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220935",
+      "nomeMunicipio": "Santana do Piau├¡",
+      "relatorioId": 847,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220937",
+      "nomeMunicipio": "Santa Rosa do Piau├¡",
+      "relatorioId": 848,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220940",
+      "nomeMunicipio": "Santo Ant├┤nio de Lisboa",
+      "relatorioId": 849,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220945",
+      "nomeMunicipio": "Santo Ant├┤nio dos Milagres",
+      "relatorioId": 850,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220950",
+      "nomeMunicipio": "Santo In├ício do Piau├¡",
+      "relatorioId": 851,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220955",
+      "nomeMunicipio": "S├úo Braz do Piau├¡",
+      "relatorioId": 852,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220960",
+      "nomeMunicipio": "S├úo F├®lix do Piau├¡",
+      "relatorioId": 853,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220965",
+      "nomeMunicipio": "S├úo Francisco de Assis do Piau├¡",
+      "relatorioId": 854,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220970",
+      "nomeMunicipio": "São Francisco do Piauí",
+      "relatorioId": 855,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220975",
+      "nomeMunicipio": "S├úo Gon├ºalo do Gurgu├®ia",
+      "relatorioId": 856,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220980",
+      "nomeMunicipio": "S├úo Gon├ºalo do Piau├¡",
+      "relatorioId": 857,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220985",
+      "nomeMunicipio": "S├úo Jo├úo da Canabrava",
+      "relatorioId": 858,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220987",
+      "nomeMunicipio": "S├úo Jo├úo da Fronteira",
+      "relatorioId": 859,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220990",
+      "nomeMunicipio": "S├úo Jo├úo da Serra",
+      "relatorioId": 860,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220995",
+      "nomeMunicipio": "S├úo Jo├úo da Varjota",
+      "relatorioId": 861,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "220997",
+      "nomeMunicipio": "S├úo Jo├úo do Arraial",
+      "relatorioId": 862,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221000",
+      "nomeMunicipio": "S├úo Jo├úo do Piau├¡",
+      "relatorioId": 863,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221005",
+      "nomeMunicipio": "S├úo Jos├® do Divino",
+      "relatorioId": 864,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221010",
+      "nomeMunicipio": "S├úo Jos├® do Peixe",
+      "relatorioId": 865,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221020",
+      "nomeMunicipio": "S├úo Jos├® do Piau├¡",
+      "relatorioId": 866,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221030",
+      "nomeMunicipio": "S├úo Juli├úo",
+      "relatorioId": 867,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221035",
+      "nomeMunicipio": "S├úo Louren├ºo do Piau├¡",
+      "relatorioId": 868,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221037",
+      "nomeMunicipio": "S├úo Luis do Piau├¡",
+      "relatorioId": 869,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221038",
+      "nomeMunicipio": "S├úo Miguel da Baixa Grande",
+      "relatorioId": 870,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221039",
+      "nomeMunicipio": "S├úo Miguel do Fidalgo",
+      "relatorioId": 871,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221040",
+      "nomeMunicipio": "S├úo Miguel do Tapuio",
+      "relatorioId": 872,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221050",
+      "nomeMunicipio": "S├úo Pedro do Piau├¡",
+      "relatorioId": 873,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221060",
+      "nomeMunicipio": "S├úo Raimundo Nonato",
+      "relatorioId": 874,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221062",
+      "nomeMunicipio": "Sebasti├úo Barros",
+      "relatorioId": 875,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221063",
+      "nomeMunicipio": "Sebasti├úo Leal",
+      "relatorioId": 876,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221065",
+      "nomeMunicipio": "Sigefredo Pacheco",
+      "relatorioId": 877,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221070",
+      "nomeMunicipio": "Sim├Áes",
+      "relatorioId": 878,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221080",
+      "nomeMunicipio": "Simpl├¡cio Mendes",
+      "relatorioId": 879,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221090",
+      "nomeMunicipio": "Socorro do Piau├¡",
+      "relatorioId": 880,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221093",
+      "nomeMunicipio": "Sussuapara",
+      "relatorioId": 881,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221095",
+      "nomeMunicipio": "Tamboril do Piau├¡",
+      "relatorioId": 882,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221097",
+      "nomeMunicipio": "Tanque do Piau├¡",
+      "relatorioId": 883,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221100",
+      "nomeMunicipio": "Teresina",
+      "relatorioId": 780,
+      "novo": false,
+      "linhasCriadas": 1
+    },
+    {
+      "codigoMunicipio": "221110",
+      "nomeMunicipio": "Uni├úo",
+      "relatorioId": 884,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221120",
+      "nomeMunicipio": "Uru├ºu├¡",
+      "relatorioId": 885,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221130",
+      "nomeMunicipio": "Valen├ºa do Piau├¡",
+      "relatorioId": 886,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221135",
+      "nomeMunicipio": "V├írzea Branca",
+      "relatorioId": 887,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221140",
+      "nomeMunicipio": "V├írzea Grande",
+      "relatorioId": 888,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221150",
+      "nomeMunicipio": "Vera Mendes",
+      "relatorioId": 889,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221160",
+      "nomeMunicipio": "Vila Nova do Piau├¡",
+      "relatorioId": 890,
+      "novo": true,
+      "linhasCriadas": 132
+    },
+    {
+      "codigoMunicipio": "221170",
+      "nomeMunicipio": "Wall Ferraz",
+      "relatorioId": 891,
+      "novo": true,
+      "linhasCriadas": 132
+    }
+  ],
+  "validacao": {
+    "ok": true,
+    "problemas": []
+  }
+}

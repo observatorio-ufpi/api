@@ -1,0 +1,28 @@
+{
+  "modo": "apply",
+  "resumo": {
+    "pares": 365,
+    "municipios": 22,
+    "camposLevadosDeAParaB": 89,
+    "linhasCopiadasDeAParaB": 1,
+    "relatoriosApagados": 365,
+    "diferencasOriginaisMantidasComoEmB": 127
+  },
+  "validacao": {
+    "duplicadasRestantes": {
+      "RelatorioMunicipal06": 0,
+      "RelatorioMunicipal0708": 0,
+      "RelatorioMunicipal0912": 0,
+      "RelatorioMunicipal1314": 0,
+      "RelatorioMunicipal1516": 0,
+      "RelatorioMunicipal1718": 0,
+      "RelatorioMunicipal1920": 0,
+      "RelatorioMunicipal21": 0,
+      "RelatorioMunicipal23": 0
+    },
+    "camposErrados": [],
+    "linhasFaltando": [],
+    "apagadosAindaPresentes": []
+  },
+  "ok": true
+}
