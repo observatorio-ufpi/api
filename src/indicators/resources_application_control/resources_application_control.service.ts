@@ -1650,6 +1650,7 @@ export class ResourcesApplicationControlService {
             },
             select: {
               valorAplicado: true,
+              percentualAplicado: true,
               tipo: true,
             },
           },
@@ -1704,12 +1705,12 @@ export class ResourcesApplicationControlService {
 
     const modifiedEdInfantilVAATApplicationControl23 =
       edInfantilVAATApplicationControl23.map((item) => {
-        const indicadorArt212 =
-          item.indicadoresArt212.find(
-            (indicadorArt212) =>
-              indicadorArt212.tipo ===
-              IndicadoresArt212Tipos23.PROPORCAO_50_PORCENTO_FUNDEB_VAAT_EDUCACAO_INFANTIL,
-          )?.valorAplicado || 0;
+        const linha16 = item.indicadoresArt212.find(
+          (indicadorArt212) =>
+            indicadorArt212.tipo ===
+            IndicadoresArt212Tipos23.PROPORCAO_50_PORCENTO_FUNDEB_VAAT_EDUCACAO_INFANTIL,
+        );
+        const indicadorArt212 = linha16?.valorAplicado || 0;
 
         const receitaItem =
           item.receita.find(
@@ -1718,9 +1719,16 @@ export class ResourcesApplicationControlService {
               ItemReceitaTipos23.FUNDEB_COMPLEMENTACAO_DA_UNIAO_VAAT,
           )?.receitasRealizadasAteBimestre || 0;
 
-        // Calcular a porcentagem 16E / 6.3C * 100
+        // % aplicado: o percentual oficial da linha 16 do RREO quando existe; senão
+        // 16E / 6.3C * 100. Os dois são iguais onde dá para calcular (2023, 2025 e os
+        // 14 municípios de 2024 com valor), mas em 2024 a maioria só tem o percentual
+        // (preenchido pela correção da Tabela 11), e o cálculo dava 0.
         const percentage =
-          receitaItem !== 0 ? (indicadorArt212 / receitaItem) * 100 : 0;
+          linha16?.percentualAplicado > 0
+            ? linha16.percentualAplicado
+            : receitaItem !== 0
+              ? (indicadorArt212 / receitaItem) * 100
+              : 0;
 
         return {
           ano: item.ano,

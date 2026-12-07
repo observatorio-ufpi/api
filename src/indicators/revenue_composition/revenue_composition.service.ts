@@ -2456,9 +2456,12 @@ export class RevenueCompositionService {
         { key: 'revenues1520', data: modifiedRevenues1520 },
         { key: 'revenues2123', data: modifiedRevenues2123 },
       ]);
+    }
 
-      // Aplicar filtro por ano se especificado
-      if (anoInicial || anoFinal) {
+    // Aplicar filtro por ano se especificado (mesmo bloco das outras composições;
+    // antes, o agrupamento por município devolvia sempre 2007 a 2025)
+    if (anoInicial || anoFinal) {
+      if (groupType === GroupType.MUNICIPIO) {
         Object.keys(groupedData).forEach((municipio) => {
           Object.keys(groupedData[municipio]).forEach((periodo) => {
             groupedData[municipio][periodo] = groupedData[municipio][
@@ -2471,17 +2474,7 @@ export class RevenueCompositionService {
             });
           });
         });
-      }
-    } else if (groupType === GroupType.ANO) {
-      groupedData = this.groupByAno([
-        { key: 'revenues0708', data: modifiedRevenues0708 },
-        { key: 'revenues0914', data: modifiedRevenues0914 },
-        { key: 'revenues1520', data: modifiedRevenues1520 },
-        { key: 'revenues2123', data: modifiedRevenues2123 },
-      ]);
-
-      // Aplicar filtro por ano se especificado
-      if (anoInicial || anoFinal) {
+      } else if (groupType === GroupType.ANO) {
         Object.keys(groupedData).forEach((ano) => {
           const anoNum = parseInt(ano);
           if (anoInicial && anoNum < anoInicial) {

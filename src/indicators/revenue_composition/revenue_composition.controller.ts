@@ -624,4 +624,56 @@ export class RevenueCompositionController {
       },
     );
   }
+
+  // Todas as partes da composição da receita numa chamada só (painel de
+  // indicadores, "De onde vem a receita"). Mesmo formato de cada rota acima,
+  // uma chave por parte; evita 12 idas e vindas do navegador.
+  @Get('todas/:groupType')
+  async todasComposicoes(
+    @Param('groupType') groupType: GroupType,
+    @Query()
+    {
+      codigoMunicipio,
+      aglomeradoMunicipio,
+      faixaPopulacionalMunicipio,
+      territorioDeDesenvolvimentoMunicipio,
+      gerenciaRegionalMunicipio,
+      anoInicial,
+      anoFinal,
+    }: IndicatorsFiltersDto,
+    @Query()
+    { page = 1, limit = 10 }: PaginationDto,
+  ) {
+    const filters = buildFilters({
+      codigoMunicipio,
+      aglomeradoMunicipio,
+      faixaPopulacionalMunicipio,
+      territorioDeDesenvolvimentoMunicipio,
+      gerenciaRegionalMunicipio,
+    });
+    const paginacao = { page: Number(page), limit: Number(limit) };
+    const s = this.revenueCompositionService;
+    const partes = {
+      iptu: s.iptuComposition.bind(s),
+      iss: s.issComposition.bind(s),
+      itbi: s.itbiComposition.bind(s),
+      irrf: s.irrfComposition.bind(s),
+      ipva: s.cotaParteIpvaComposition.bind(s),
+      icms: s.cotaParteIcmsComposition.bind(s),
+      fpm: s.fpmComposition.bind(s),
+      iofOuro: s.cotaParteIofOuroComposition.bind(s),
+      outrasTransferencias: s.outrasTransferenciasComposition.bind(s),
+      icmsDesoneracao: s.icmsDesoneracaoComposition.bind(s),
+      ipi: s.cotaParteIpiComposition.bind(s),
+      itr: s.cotaParteItrComposition.bind(s),
+    };
+    const respostas = await Promise.all(
+      Object.values(partes).map((fn) =>
+        fn(groupType, filters, anoInicial, anoFinal, paginacao),
+      ),
+    );
+    return Object.fromEntries(
+      Object.keys(partes).map((chave, i) => [chave, respostas[i]]),
+    );
+  }
 }
