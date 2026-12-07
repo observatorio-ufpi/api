@@ -74,8 +74,8 @@ export class LocalidadesService {
         value: g.gerencia_regional,
       })),
       aglomerados: aglomerados.map((a) => ({
-        label: a.aglomerado_urbano,
-        value: a.aglomerado_urbano,
+        label: a.aglomerado,
+        value: a.aglomerado,
       })),
       faixasPopulacionais: faixasPopulacionais.map((f) => ({
         label: f.faixa_populacional,
